@@ -1,0 +1,15 @@
+// Styles globaux de l'application.
+
+// Popups des entités : tableau compact, comme dans l'export qgis2web.
+.leaflet-popup-content table.qgis-popup {
+  border-collapse: collapse;
+
+  td {
+    padding: 2px 4px;
+    border-bottom: 1px solid #eee;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+}
